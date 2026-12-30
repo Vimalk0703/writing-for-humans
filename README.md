@@ -18,6 +18,8 @@ a job. This one tells it to write the way you talk, drop the stock phrases, and 
 The gap in brackets is on purpose. The first version never said what the tool does, and the skill will
 not make it up for you.
 
+Read the full guide, with the prompt and the word list: [aiwithvimal.com/r/writing-for-humans](https://aiwithvimal.com/r/writing-for-humans).
+
 By [AI with Vimal](https://aiwithvimal.com/library), a free library of AI guides.
 
 ## What you get
